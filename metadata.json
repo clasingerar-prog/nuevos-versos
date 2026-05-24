@@ -1,0 +1,6 @@
+{
+  "name": "Versículos Bíblicos QR",
+  "description": "Una aplicación web interactiva y responsiva que muestra un versículo bíblico aleatorio de una selección de 100 textos de esperanza y aliento, optimizada para escaneos QR en dispositivos móviles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
